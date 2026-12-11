@@ -1,0 +1,20 @@
+# Build artifacts
+build/
+*.o
+*.obj
+*.exe
+BankSystem
+BankSystem.exe
+
+# Temporary file operations
+data/*.tmp
+*.tmp
+
+# VS Code / IDE configs
+.vscode/
+.idea/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+/data/
